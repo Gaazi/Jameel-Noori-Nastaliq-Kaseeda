@@ -2,6 +2,9 @@
 
 ![npm](https://img.shields.io/badge/npm-jameel--noori--nastaliq--kasheeda-cb3837) ![Format](https://img.shields.io/badge/format-WOFF2-blue) ![Size](https://img.shields.io/badge/size-5.9%20MB-slate) ![RTL](https://img.shields.io/badge/script-Urdu%20%7C%20RTL-10b981)
 
+> **Live Interactive Preview:** Test all 14 Urdu, Arabic & Persian fonts live at **[https://gaazi.github.io/Urdu-Fonts/](https://gaazi.github.io/Urdu-Fonts/)**
+
+
 Web font package and CDN-ready CSS stylesheet for Jameel Noori Nastaliq Kasheeda (v3) Urdu calligraphy.
 
 > **Note:** Fixed stylesheet bug where `src` previously loaded regular Jameel Noori instead of `JameelNooriNastaliqKasheeda3.woff2`, and corrected `font-family` to `JameelNooriNastaliqKasheedah` (with `J.N.N.Kashida` alias).
